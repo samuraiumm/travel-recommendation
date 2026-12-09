@@ -20,14 +20,70 @@
       <button id="clearBtn">Clear</button>
     </div>
   </nav>
+
   <section class="hero">
     <div class="hero-text">
+      <span class="eyebrow">Your next adventure starts here</span>
       <h1>Let's Explore the World Together</h1>
-      <p>TravelBloom helps you discover amazing beaches, ancient temples and unforgettable countries. Use the search bar above to get personalised recommendations for your next trip.</p>
-      <a class="cta" href="about.html">Learn More</a>
+      <p>Discover amazing beaches, ancient temples and unforgettable countries. Use the search bar above for personalised recommendations.</p>
+      <div class="hero-actions">
+        <a class="cta" href="#destinations">Explore Destinations</a>
+        <a class="cta ghost" href="about.html">Learn More</a>
+      </div>
     </div>
   </section>
+
   <section id="results" class="results"></section>
+
+  <section class="stats">
+    <div><strong>13+</strong><span>Dream destinations</span></div>
+    <div><strong>6</strong><span>Countries covered</span></div>
+    <div><strong>100%</strong><span>Free recommendations</span></div>
+    <div><strong>24/7</strong><span>Inspiration</span></div>
+  </section>
+
+  <section class="section" id="categories">
+    <h2 class="section-title">Browse by travel style</h2>
+    <p class="section-sub">Pick what you love and let us do the planning.</p>
+    <div class="categories">
+      <a class="cat" style="background-image:url('images/maldives.jpg')" href="#destinations"><span>Beaches</span></a>
+      <a class="cat" style="background-image:url('images/angkor.jpg')" href="#destinations"><span>Temples</span></a>
+      <a class="cat" style="background-image:url('images/tokyo.jpg')" href="#destinations"><span>Cities</span></a>
+    </div>
+  </section>
+
+  <section class="section alt" id="destinations">
+    <h2 class="section-title">Trending destinations</h2>
+    <p class="section-sub">Hand-picked places travellers are loving right now.</p>
+    <div class="grid">
+      <article class="dest big"><img src="images/bora-bora.jpg" alt="Bora Bora" /><div class="dest-info"><h3>Bora Bora</h3><p>French Polynesia</p></div></article>
+      <article class="dest"><img src="images/kyoto.jpg" alt="Kyoto" /><div class="dest-info"><h3>Kyoto</h3><p>Japan</p></div></article>
+      <article class="dest"><img src="images/taj-mahal.jpg" alt="Taj Mahal" /><div class="dest-info"><h3>Taj Mahal</h3><p>India</p></div></article>
+      <article class="dest"><img src="images/sydney.jpg" alt="Sydney" /><div class="dest-info"><h3>Sydney</h3><p>Australia</p></div></article>
+      <article class="dest"><img src="images/rio.jpg" alt="Rio de Janeiro" /><div class="dest-info"><h3>Rio de Janeiro</h3><p>Brazil</p></div></article>
+      <article class="dest"><img src="images/fiji.jpg" alt="Fiji" /><div class="dest-info"><h3>Fiji</h3><p>Pacific Islands</p></div></article>
+      <article class="dest"><img src="images/copacabana.jpg" alt="Copacabana" /><div class="dest-info"><h3>Copacabana</h3><p>Brazil</p></div></article>
+      <article class="dest"><img src="images/melbourne.jpg" alt="Melbourne" /><div class="dest-info"><h3>Melbourne</h3><p>Australia</p></div></article>
+      <article class="dest"><img src="images/tirupati.jpg" alt="Tirupati" /><div class="dest-info"><h3>Tirupati</h3><p>India</p></div></article>
+      <article class="dest"><img src="images/sao-paulo.jpg" alt="São Paulo" /><div class="dest-info"><h3>São Paulo</h3><p>Brazil</p></div></article>
+    </div>
+  </section>
+
+  <section class="banner" style="background-image:linear-gradient(rgba(0,30,50,.55),rgba(0,30,50,.55)),url('images/maldives.jpg')">
+    <h2>Ready for your next escape?</h2>
+    <p>Tell us what you're looking for and we'll point you to the perfect spot.</p>
+    <a class="cta" href="contact.html">Get in Touch</a>
+  </section>
+
+  <footer class="footer">
+    <div class="brand">TravelBloom</div>
+    <ul class="links">
+      <li><a href="travel_recommendation.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <small>&copy; 2026 TravelBloom. All rights reserved.</small>
+  </footer>
   <script src="travel_recommendation.js"></script>
 </body>
 </html>

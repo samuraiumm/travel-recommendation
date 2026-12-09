@@ -20,10 +20,23 @@
       <button id="clearBtn">Clear</button>
     </div>
   </nav>
-  <main class="page">
+
+  <header class="page-hero" style="background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('images/bora-bora.jpg')">
     <h1>Contact Us</h1>
-    <p>Email: <a href="mailto:contact@travelbloom.example">contact@travelbloom.example</a><br>Phone: +60 3-1234 5678<br>Address: Seri Kembangan, Selangor, Malaysia</p>
-    <form action="mailto:contact@travelbloom.example" method="post" enctype="text/plain" class="contact-form">
+    <p>Questions or travel ideas? We reply within 24 hours.</p>
+  </header>
+
+  <section id="results" class="results"></section>
+
+  <section class="section contact-wrap">
+    <div class="contact-info">
+      <h2 class="section-title">Get in touch</h2>
+      <div class="info-item"><span class="icon">&#9993;</span><div><strong>Email</strong><br><a href="mailto:contact@travelbloom.example">contact@travelbloom.example</a></div></div>
+      <div class="info-item"><span class="icon">&#9742;</span><div><strong>Phone</strong><br>+60 3-1234 5678</div></div>
+      <div class="info-item"><span class="icon">&#9906;</span><div><strong>Address</strong><br>Seri Kembangan, Selangor, Malaysia</div></div>
+    </div>
+    <form action="mailto:contact@travelbloom.example" method="post" enctype="text/plain" class="contact-form card-form">
+      <h2>Send us a message</h2>
       <label for="name">Name</label>
       <input type="text" id="name" name="name" required />
       <label for="email">Email</label>
@@ -32,8 +45,17 @@
       <textarea id="message" name="message" rows="5" required></textarea>
       <button type="submit">Send Message</button>
     </form>
-  </main>
-  <section id="results" class="results"></section>
+  </section>
+
+  <footer class="footer">
+    <div class="brand">TravelBloom</div>
+    <ul class="links">
+      <li><a href="travel_recommendation.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <small>&copy; 2026 TravelBloom. All rights reserved.</small>
+  </footer>
   <script src="travel_recommendation.js"></script>
 </body>
 </html>
